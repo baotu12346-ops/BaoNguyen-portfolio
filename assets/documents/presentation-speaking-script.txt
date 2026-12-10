@@ -1,0 +1,211 @@
+# Presentation Script – Informational Interview Project
+
+## Slide 1 – From Pharmacy to Corporate Finance
+
+*30 seconds*
+
+Good morning, everyone.
+
+Today, I'm going to talk about my informational interview project and what I learned from it.
+
+My presentation will cover three main things: my research about corporate finance, the companies I researched, and my interview with Tri Bui from Smithfield Foods.
+
+Since I recently switched from pharmacy to finance, I wanted to understand what working in finance actually looks like and how I should prepare for my future career.
+
+## Slide 2 – Why Corporate Finance?
+
+*45 seconds*
+
+Before coming to Suffolk, I studied pharmacy and worked in pharmacy retail management in Vietnam.
+
+During that time, I became interested in the business side of the company, especially revenue, costs, and financial performance. That's one of the reasons why I decided to pursue a master's degree in finance.
+
+Right now, I'm interested in both investment analysis and corporate finance.
+
+However, for this project, I chose corporate finance because I want to understand how companies manage their financial performance and make business decisions.
+
+## Slide 3 – Financial Analyst: Salary &amp; Outlook
+
+*50 seconds*
+
+The position I researched is financial analyst, particularly in financial planning and analysis, also known as FP&amp;A.
+
+According to the Bureau of Labor Statistics, the median annual salary is around 103 thousand dollars.
+
+The lowest 10 percent earn less than approximately 64 thousand dollars, while the highest 10 percent earn more than 180 thousand dollars.
+
+Of course, the salary depends on experience, location, and the specific position.
+
+Employment is projected to grow by 7 percent from 2025 to 2035, with around 29,500 job openings each year.
+
+These numbers are for the broader financial analyst occupation, not just FP&amp;A.
+
+## Slide 4 – What Skills Do Employers Look For?
+
+*45 seconds*
+
+Based on my research, there are four main areas of skills that financial analysts need.
+
+The first one is financial knowledge, including accounting, budgeting, and forecasting.
+
+The second is technical skills, such as Excel, financial modeling, and data analysis.
+
+Financial analysts also need to understand business performance and communicate their findings to management.
+
+For example, if a company's expenses are higher than expected, an analyst needs to explain why it happened, rather than just reporting the numbers.
+
+That's also why I'm interested in business analytics.
+
+## Slide 5 – Two Companies in Virginia
+
+*50 seconds*
+
+I researched two companies in Virginia: Smithfield Foods and Howmet Aerospace.
+
+The position at Smithfield Foods is an FP&amp;A Analyst, while the position at Howmet Aerospace is a Financial Analyst.
+
+Both companies require knowledge of accounting, finance, Excel, and strong analytical skills.
+
+Smithfield also requires relevant work experience and communication skills.
+
+For Howmet, experience with Power BI, ERP systems, or manufacturing finance is desirable.
+
+What I noticed is that having financial knowledge alone might not be enough. Employers also expect candidates to have practical and technical skills.
+
+## Slide 6 – Smithfield Foods
+
+*45 seconds*
+
+For the employer research, I chose Smithfield Foods because this is where my interviewee currently works.
+
+I found three interesting facts about the company.
+
+First, Smithfield Foods has over 15.5 billion dollars in annual sales.
+
+Second, it is publicly traded on Nasdaq under the ticker SFD.
+
+Third, according to my research, the company completed its acquisition of Nathan's Famous in October 2026.
+
+I was interested in learning how the corporate finance department supports the operations of such a large company.
+
+## Slide 7 – A Question I Prepared
+
+*30 seconds*
+
+Based on the acquisition, I prepared this question:
+
+How does corporate finance support major business decisions like acquisitions, and how does FP&amp;A evaluate financial performance afterward?
+
+I wanted to understand how finance contributes to business strategy, rather than just preparing financial reports.
+
+However, during our actual interview, we focused more on my career preparation, résumé, and his experience using AI in finance.
+
+## Slide 8 – Finding a Professional on LinkedIn
+
+*40 seconds*
+
+For my alternative research source, I used LinkedIn.
+
+I found Tri Bui, who is currently working as a Corporate Finance Associate at Smithfield Foods.
+
+Actually, we went to the same high school in Vietnam, so it was quite comfortable for me to reach out to him.
+
+Since I recently changed my field of study, I wanted to ask someone who already has experience working in corporate finance in the United States.
+
+I also wanted to get some practical advice about preparing for internships and future job opportunities.
+
+## Slide 9 – From LinkedIn Message to Zoom
+
+*40 seconds*
+
+I first contacted him on November 10 through LinkedIn.
+
+I explained that I had recently switched to finance and asked if he could give me some career advice.
+
+Luckily, he remembered me from high school and was willing to help.
+
+We arranged a Zoom meeting on November 15 at 4 PM.
+
+During the conversation, I also shared my résumé with him so he could give me more specific feedback.
+
+Since we are both Vietnamese, the interview was conducted in Vietnamese. I included the English translation of our LinkedIn conversation in my written assignment.
+
+## Slide 10 – Make My Résumé Show Results
+
+*1 minute 15 seconds*
+
+The first main topic we discussed was my résumé.
+
+We actually spent quite a lot of time reviewing it.
+
+He suggested that I should have different versions of my résumé depending on the position I'm applying for.
+
+For corporate finance, I should focus more on budgeting, financial reporting, and forecasting. For investment analysis, I should highlight valuation, financial modeling, and investment research.
+
+Another problem with my résumé was that many of my bullet points only described what I did, but didn't really show the results.
+
+He suggested using more numbers to demonstrate my impact, such as how much time or money I saved.
+
+He also recommended making my technical skills more specific, adjusting my coursework and certifications, and adding relevant finance and AI projects.
+
+This was probably the most practical advice I received because I could start making changes to my résumé immediately.
+
+## Slide 11 – A Different Academic and Career Plan
+
+*55 seconds*
+
+Another important topic was my academic plan.
+
+I'm currently pursuing a master's degree in finance. However, we discussed the possibility of getting a dual degree in Finance and Business Analytics.
+
+This could give me more time to prepare for my career, develop additional technical skills, and potentially have more opportunities to find an internship.
+
+We also talked about starting my career at one of the Big Four firms, which are Deloitte, PwC, EY, and KPMG.
+
+I think working at one of these companies could be a good opportunity to gain professional experience early in my career.
+
+I'm still exploring these options and haven't made a final decision yet.
+
+## Slide 12 – AI in Real Corporate Finance Work
+
+*1 minute*
+
+The most interesting part for me was when he shared his actual experience working in corporate finance.
+
+He talked about how he uses AI tools, such as Microsoft Copilot, to automate financial reporting and help save time and reduce costs.
+
+Before talking with him, I mostly focused on traditional finance knowledge, like valuation and financial modeling.
+
+But I realized that knowing how to apply technology to finance could also give me an advantage.
+
+For me, it's not about replacing finance knowledge with AI. I still need to understand the financial concepts first.
+
+But if I can combine finance, data analytics, and AI, I could become more efficient at my job.
+
+That's another reason why I'm considering a dual degree in Business Analytics.
+
+## Slide 13 – What I Will Do Differently
+
+*50 seconds*
+
+After this interview, there are three things I want to focus on.
+
+First, I want to improve my résumé and create different versions for different finance positions.
+
+Second, I want to develop more practical skills, especially financial modeling, data analysis, and AI applications in finance.
+
+Finally, I want to explore more internship opportunities, the dual-degree program, and career opportunities at the Big Four firms.
+
+Since I switched from pharmacy to finance, sometimes I feel like there are still so many things I need to learn.
+
+This conversation helped me understand what I should prioritize and how I can better prepare for my future career.
+
+## Slide 14 – Questions?
+
+*10 seconds*
+
+These are the main sources I used for my research.
+
+Overall, this interview was very helpful for my career preparation.
+
+Thank you everyone for listening. I'm happy to answer any questions.

@@ -1,0 +1,33 @@
+Bao Nguyen
+Boston, MA | https://www.linkedin.com/in/bao-nguyen-1209-/
+EDUCATION
+Suffolk University, Sawyer Business School	Boston, MA
+Master of Science in Finance | Cumulative GPA: 4.0/4.0	Expected Dec 2027
+Coursework: Corporate Finance, Financial Statement Analysis and Valuation, Financial Forecasting, Investment Analysis, Investment Banking
+Award: CFA Student Scholarship (2026)
+Hanoi University of Pharmacy	Hanoi, Vietnam
+Bachelor of Pharmacy	Aug 2020 - May 2025
+EXPERIENCE
+CMISTONE	Hanoi, Vietnam
+Corporate Finance Intern	May 2025 – Mar 2026
+Evaluated a historical proposal for a $4.9M engineered-stone plant using an eight-year Excel cash flow model that projected a $2.2M NPV and a 30.5% IRR.
+Identified a projected $41.5K first-year repayment shortfall on $3.4M in proposed bank financing by comparing projected repayment sources with scheduled principal and interest.
+Vi Dan Pharmacy	Hanoi, Vietnam
+Investment Analyst Intern	Jan 2024 – Aug 2024
+Evaluated four proposed pharmacy locations using monthly cash flow forecasts, store-level profitability, working capital requirements, and downside scenarios.
+Recommended proceeding with three locations and deferring the fourth until the first two met sales targets. The four-store base case projected a $101K NPV and 16.4% IRR.
+Finance Analyst Intern	May 2023 – Aug 2023
+Built an Excel model to assess $336K in net working capital and the cash conversion cycle for a pharmacy retailer with $10.1M in annualized revenue.
+Modeled a 25% inventory reduction and improved supplier terms, projecting a 12.6-day reduction in the cash conversion cycle and $269K in potential cash release.
+Pharmacy Operations Assistant (Part-Time)	Dec 2021 – May 2023
+Checked stock levels and updated inventory records to support daily pharmacy operations
+LEADERSHIP
+Head of Finance, Hanoi University of Pharmacy Student Association	Aug 2020 – May 2023
+Helped secure approximately $21K in total sponsorship support for the Pharmacy Student Talent Competition, twice the prior edition’s total.
+Prepared financial reports for sponsors and senior leadership on a student event that generated over $5K in revenue at a 30% profit margin.
+SKILLS AND CREDENTIALS
+Finance: Three-statement modeling, DCF valuation, comparable company analysis, financial statement analysis, credit analysis, forecasting
+Technical: Excel (VBA, Power Query), PowerPoint, Power BI, Python (basic)
+Certifications: CFA Program candidate (May 2027), Bloomberg Market Concepts, Excel VBA (LinkedIn Learning)
+Languages: Vietnamese (native), English (full professional proficiency)
+Additional Honor: Second Prize, National Chemistry Olympiad (2020)
