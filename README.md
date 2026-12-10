@@ -4,7 +4,7 @@ Editable, responsive static website for GitHub Pages. No framework, account syst
 
 ## Content status
 
-The four portfolio pages are present. The Informational Interview section and its public documents were removed at the user’s request. The approved homepage, statement of purpose, and written reflection are preserved verbatim. The approved cover letter body is preserved verbatim with its private phone/email header line removed. The reflection is 508 words.
+The five portfolio pages are present. The Informational Interview page contains the restored original LinkedIn request with English translation and the original final presentation, with PDF previews and downloads. The approved homepage, statement of purpose, and written reflection are preserved verbatim. The approved cover letter body is preserved verbatim with its private phone/email header line removed. The reflection is 508 words.
 
 The original IMP reflection recording is included as a compressed, metadata-stripped MP4.
 
@@ -18,6 +18,7 @@ When changing approved prose, update both the page and corresponding file in `as
 
 - `index.html`: professional portrait, approved introduction, and elevator pitch.
 - `professional-profile.html`: public résumé, cover letter, LinkedIn.
+- `informational-interview.html`: original LinkedIn request, English translation, and final PowerPoint/PDF presentation.
 - `statement-of-purpose.html`: approved statement.
 - `imp-reflection.html`: approved reflection, embedded reflection video, and recording script.
 - `privacy.html`: disclosed privacy edits and source limitations.
@@ -43,7 +44,7 @@ IMP reflection: 148.81 seconds, 720 × 1280, H.264 video, AAC audio, fast-start 
 2. Upload the **contents** of this folder, preserving its `assets/` subfolders. `index.html` must be at the repository root. Do not upload only the ZIP file or put the site one folder below the repository root. Include `.nojekyll`.
 3. Open repository **Settings → Pages**. Under **Build and deployment**, set **Source: Deploy from a branch**, choose **main**, choose **/(root)**, and select **Save**.
 4. Wait for the Pages deployment to finish and use GitHub’s **Visit site** link. The expected address has the form `https://ACCOUNT.github.io/REPOSITORY/`; this is a template, not confirmation that publishing succeeded.
-5. Test the published site while signed out: all four pages, document downloads, LinkedIn, video sound, playback, seeking, and mobile menu. Inspect the Pages deployment if any link returns 404.
+5. Test the published site while signed out: all five pages, document downloads, LinkedIn, video sound, playback, seeking, and mobile menu. Inspect the Pages deployment if any link returns 404.
 6. Submit the verified public website URL on Canvas by **December 11, 2026 at 11:59 PM Eastern**. The local preview URL and ZIP path are not submission URLs.
 
 GitHub documentation: [Creating a Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site), [Configuring a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [File limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
