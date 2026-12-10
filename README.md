@@ -6,7 +6,7 @@ Editable, responsive static website for GitHub Pages. No framework, account syst
 
 The five requested pages are present. The approved homepage, statement of purpose, and written reflection are preserved verbatim. The approved cover letter body is preserved verbatim with its private phone/email header line removed. The reflection is 508 words.
 
-The original IMP reflection video and original `Bao_Nguyen_Informational_Interview_Presentation.pptx` were referenced in the previous chat but could not be recovered as files. The site explicitly labels these two missing items. A recovered 14-slide speaking script is included; it is not the original PowerPoint. Reattach both original files to complete these components.
+The original IMP reflection recording is now included as a compressed, metadata-stripped MP4. The original `Bao_Nguyen_Informational_Interview_Presentation.pptx` was referenced in the previous chat but could not be recovered as a file. Its absence is clearly labeled. A recovered 14-slide speaking script is included; it is not the original PowerPoint. Reattach the original deck to complete that component.
 
 ## Preview and edit
 
@@ -20,10 +20,11 @@ When changing approved prose, update both the page and corresponding file in `as
 - `professional-profile.html`: public résumé, cover letter, LinkedIn.
 - `informational-interview.html`: English outreach translation, interview summary, recovered presentation script, full assignment text.
 - `statement-of-purpose.html`: approved statement.
-- `imp-reflection.html`: approved reflection and recording script, with missing-video notice.
+- `imp-reflection.html`: approved reflection, embedded reflection video, and recording script.
 - `privacy.html`: disclosed privacy edits and source limitations.
 - `assets/documents/`: public downloads and print editions.
-- `assets/media/elevator-pitch.mp4`: compressed, metadata-stripped recording.
+- `assets/media/elevator-pitch.mp4`: compressed, metadata-stripped elevator pitch.
+- `assets/media/imp-reflection.mp4`: compressed, metadata-stripped IMP reflection.
 - `.nojekyll`: tells GitHub Pages to serve static files directly.
 
 ## Privacy
@@ -34,7 +35,7 @@ Private phone/email details, private Zoom URLs/passwords, personal Facebook link
 
 Elevator pitch: 72.44 seconds, 720 × 1280, H.264 video, AAC audio, MP4 with fast-start metadata, 5,846,784 bytes. The original was 141,373,373 bytes. The recording is preserved without trimming or speed changes, so it exceeds the one-minute target by about 12 seconds.
 
-To finish the reflection video, convert the original to H.264/AAC MP4 with fast start, remove metadata and extra data tracks, keep it below 25 MB for browser uploads and below GitHub’s 100 MiB file limit, and replace the unavailable-video panel in `imp-reflection.html` with a native `<video controls playsinline preload="metadata">` element. Confirm duration, audible audio, playback, and seeking. Do not label the preparation script as a verbatim transcript without comparing it with the recording.
+IMP reflection: 148.81 seconds, 720 × 1280, H.264 video, AAC audio, fast-start MP4, 12,015,840 bytes. The original was 290,140,619 bytes. It is preserved without trimming or speed changes, so it exceeds the two-minute target by about 29 seconds. Native playback controls, a poster, and an MP4 download are included. Both preparation scripts remain distinct from verified transcripts.
 
 Place a privacy-reviewed original PowerPoint in `assets/documents/`, then replace the missing-deck notice with a working download link. Inspect slide notes, hidden slides, embedded screenshots, links, and document properties for private information.
 
